@@ -5,3 +5,5 @@ def add_task(task):
 def view_tasks():
     for t in tasks:
         print(t)
+def delete_task(task):
+    tasks.remove(task)
